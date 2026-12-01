@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://meet-duggar23.vercel.app/">
-    <img src="./logo2.png" width="105" alt="Meet Duggar Logo">
+    <img src="./logo3.png" width="105" alt="Meet Duggar Logo">
   </a>
 </p>
 
