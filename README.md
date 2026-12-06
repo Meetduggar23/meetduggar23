@@ -1,4 +1,3 @@
-
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
@@ -38,11 +37,11 @@
 
 <!-- ==================== ABOUT ==================== -->
 
-## <img src="https://api.iconify.design/lucide:user-round.svg?color=%237dd3fc" width="20" height="20" alt=""> About
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%237dd3fc" width="20" height="20" alt=""> About
 
 I'm a Full Stack Software Developer and AI/ML enthusiast interested in building practical applications, intelligent systems, and useful developer tools.
 
-Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis Institute of Computer Studies and Research (SICSR)**.
+Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Symbiosis Institute of Computer Studies and Research (SICSR)**.
 
 <table width="100%">
   <tr>
@@ -74,7 +73,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== EXPERIENCE ==================== -->
 
-## <img src="https://api.iconify.design/lucide:briefcase-business.svg?color=%237dd3fc" width="20" height="20" alt=""> Experience
+## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%237dd3fc" width="20" height="20" alt=""> Experience
 
 ### GritWorks AI
 
@@ -121,7 +120,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
-## <img src="https://api.iconify.design/lucide:folder-git-2.svg?color=%237dd3fc" width="20" height="20" alt=""> Featured Projects
+## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%237dd3fc" width="20" height="20" alt=""> Featured Projects
 
 <table width="100%">
   <tr>
@@ -185,7 +184,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== AI / ML ==================== -->
 
-## <img src="https://api.iconify.design/lucide:brain-circuit.svg?color=%237dd3fc" width="20" height="20" alt=""> AI & Machine Learning
+## <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%237dd3fc" width="20" height="20" alt=""> AI & Machine Learning
 
 <table width="100%">
   <tr>
@@ -217,7 +216,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== ANDROID ==================== -->
 
-## <img src="https://api.iconify.design/lucide:smartphone.svg?color=%237dd3fc" width="20" height="20" alt=""> Android Applications
+## <img src="https://api.iconify.design/lucide/smartphone.svg?color=%237dd3fc" width="20" height="20" alt=""> Android Applications
 
 <table width="100%">
   <tr>
@@ -244,7 +243,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== WEB ==================== -->
 
-## <img src="https://api.iconify.design/lucide:globe.svg?color=%237dd3fc" width="20" height="20" alt=""> Web Applications
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%237dd3fc" width="20" height="20" alt=""> Web Applications
 
 <table width="100%">
   <tr>
@@ -289,7 +288,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== COLLEGE PROJECTS ==================== -->
 
-## <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%237dd3fc" width="20" height="20" alt=""> College Projects
+## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%237dd3fc" width="20" height="20" alt=""> College Projects
 
 <table width="100%">
   <tr>
@@ -316,7 +315,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== RESUME AND AI TOOLS ==================== -->
 
-## <img src="https://api.iconify.design/lucide:file-search.svg?color=%237dd3fc" width="20" height="20" alt=""> Resume & AI Tools
+## <img src="https://api.iconify.design/lucide/file-search.svg?color=%237dd3fc" width="20" height="20" alt=""> Resume & AI Tools
 
 <table width="100%">
   <tr>
@@ -361,7 +360,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== MORE PROJECTS ==================== -->
 
-## <img src="https://api.iconify.design/lucide:folder-open.svg?color=%237dd3fc" width="20" height="20" alt=""> More Projects
+## <img src="https://api.iconify.design/lucide/folder-open.svg?color=%237dd3fc" width="20" height="20" alt=""> More Projects
 
 <p align="center">
   <a href="https://github.com/Meetduggar23?tab=repositories">
@@ -402,7 +401,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <a id="tech-stack"></a>
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%237dd3fc" width="20" height="20" alt=""> Tech Stack
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%237dd3fc" width="20" height="20" alt=""> Tech Stack
 
 ### Programming Languages
 
@@ -453,7 +452,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <a id="achievements"></a>
 
-## <img src="https://api.iconify.design/lucide:award.svg?color=%237dd3fc" width="20" height="20" alt=""> Achievements
+## <img src="https://api.iconify.design/lucide/award.svg?color=%237dd3fc" width="20" height="20" alt=""> Achievements
 
 <table width="100%">
   <tr>
@@ -490,7 +489,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <!-- ==================== CERTIFICATIONS ==================== -->
 
-## <img src="https://api.iconify.design/lucide:book-open-check.svg?color=%237dd3fc" width="20" height="20" alt=""> Courses & Certifications
+## <img src="https://api.iconify.design/lucide/book-open-check.svg?color=%237dd3fc" width="20" height="20" alt=""> Courses & Certifications
 
 <p align="left">
   <img src="https://img.shields.io/badge/Claude_API-1a3d1a?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
@@ -511,7 +510,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA)** at **Symbiosis 
 
 <a id="contact"></a>
 
-## <img src="https://api.iconify.design/lucide:send.svg?color=%237dd3fc" width="20" height="20" alt=""> Contact
+## <img src="https://api.iconify.design/lucide/send.svg?color=%237dd3fc" width="20" height="20" alt=""> Contact
 
 <p align="center">
   <strong>Have an idea, opportunity, or project to discuss?</strong>
