@@ -36,26 +36,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a3d1a,100:000000&height=3" width="100%" alt="Divider">
-</p>
-
-<p align="center">
-  <a href="#about">About</a> •
-  <a href="#experience">Experience</a> •
-  <a href="#featured-projects">Projects</a> •
-  <a href="#ai--machine-learning">AI/ML</a> •
-  <a href="#android-applications">Android</a> •
-  <a href="#web-applications">Web</a> •
-  <a href="#tech-stack">Tech Stack</a> •
-  <a href="#achievements">Achievements</a> •
-  <a href="#contact">Contact</a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a3d1a,100:000000&height=3" width="100%" alt="Divider">
-</p>
-
 <!-- ==================== ABOUT ==================== -->
 
 ## <img src="https://api.iconify.design/lucide:user-round.svg?color=%237dd3fc" width="20" height="20" alt=""> About
