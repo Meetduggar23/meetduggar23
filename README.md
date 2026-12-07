@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://meet-duggar23.vercel.app/">
-    <img src="./logo4.png" width="120" alt="Meet Duggar Logo">
+    <img src="./logo4.png" width="130" alt="Meet Duggar Logo">
   </a>
 </p>
 
@@ -13,8 +13,20 @@
 </p>
 
 <p align="center">
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Full+Stack+Developer;Building+Practical+Software;Always+Learning+%26+Shipping">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Full+Stack+Developer;Building+Practical+Software;Always+Learning+%26+Shipping" alt="Typing animation">
+  </a>
+</p>
+
+<p align="center">
   Building practical software across AI/ML, full-stack development,
   developer tools, document editors, Android applications, and automation.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Meetduggar23&label=Profile%20views&color=7dd3fc&style=flat" alt="Profile views">
+  <img src="https://img.shields.io/badge/Open_to-Internships_%26_Opportunities-1a3d1a?style=flat-square" alt="Open to opportunities">
+  <img src="https://img.shields.io/badge/Location-Pune%2C_India-7dd3fc?style=flat-square" alt="Pune, India">
 </p>
 
 <p align="center">
@@ -35,13 +47,15 @@
   </a>
 </p>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a3d1a,100:7dd3fc&height=2" width="100%" alt="Divider">
+
 <!-- ==================== ABOUT ==================== -->
 
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%237dd3fc" width="20" height="20" alt=""> About
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%237dd3fc" width="20" height="20" alt=""> About Me
 
-I'm a Full Stack Software Developer and AI/ML enthusiast interested in building practical applications, intelligent systems, and useful developer tools.
+> I'm a Full Stack Software Developer and AI/ML enthusiast interested in building practical applications, intelligent systems, and useful developer tools.
 
-Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Symbiosis Institute of Computer Studies and Research (SICSR)**.
+Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Symbiosis Institute of Computer Studies and Research (SICSR), Pune**.
 
 <table width="100%">
   <tr>
@@ -69,6 +83,13 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   </tr>
 </table>
 
+### Academic Qualifications
+
+| Year | Degree / Certificate | Institute | CGPA / % |
+| --- | --- | --- | --- |
+| 2023 – 2027 | BCA Honours | SICSR | 7.5 / 10 |
+| 2023 | Higher Secondary School Certificate | Green Valley Public School, Bhilwara | 82.4% |
+
 ---
 
 <!-- ==================== EXPERIENCE ==================== -->
@@ -81,12 +102,26 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 `March 2026 – July 2026`
 
-- Built and enhanced LLM-based applications and conversational bot systems.
-- Contributed to full-stack development using Java, Python, and web technologies.
-- Developed JSON-driven EJS templates for dynamic chart rendering and automated PDF generation using Puppeteer.
-- Worked on AI evaluation using DeepEval, GEval, and structured test cases.
+- Built and enhanced LLM-based applications and conversational bot systems, contributing to AI-driven product development.
+- Contributed to full-stack development of the GritWorks web platform using Java, Python, and modern web technologies.
+- Developed a JSON-driven EJS templating system for dynamic chart rendering and automated PDF generation using Puppeteer.
+- Implemented AI evaluation workflows using DeepEval, GEval, and structured test cases.
 
 **Related Project:** [EJS Templates PDF Generation](https://github.com/Meetduggar23/EJS_templates_PDF_generation)
+
+---
+
+### Axlero Innovative Solutions
+
+**Web Development Intern** | Remote, India
+
+`September 2025 – November 2025`
+
+- Built responsive web apps using HTML, CSS, JavaScript, React.js, and Next.js with REST API integration.
+- Assisted in testing, deployment, debugging, and database design and optimisation using Git and Agile workflows.
+- Created technical documentation and researched emerging web technologies to improve products.
+
+---
 
 ### Oswal Engineers
 
@@ -94,9 +129,9 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 `August 2023 – October 2023`
 
-- Organized and maintained data using Microsoft Excel.
-- Prepared weekly reports and supported reporting activities.
-- Coordinated task updates and documentation.
+- Created and managed Excel spreadsheets to organise data, improve accuracy, and streamline reporting; prepared weekly task reports and coordinated with team members through regular progress updates.
+
+---
 
 ### Climate Troopers Foundation
 
@@ -104,31 +139,54 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 `January 2025 – May 2025`
 
-- Participated in community clean-up drives.
-- Contributed to tree plantation activities.
-- Supported environmental awareness workshops.
+- Contributed to "Clean the City" and "Green City" initiatives through community clean-up drives, tree plantation activities, and environmental awareness workshops.
 
-### Content Creation & Web Development
+---
 
-`2025`
+### Content Creation (DaVinci Resolve) & Web Development
 
-- Created digital content and scripts.
-- Developed responsive websites using HTML, CSS, and JavaScript.
-- Worked on company, automobile, restaurant, and coffee-themed websites.
+`2025` | Pune, India
+
+- Created digital content and scripts and developed responsive websites using HTML5, CSS3, and JavaScript, including company, automobile, and restaurant/coffee-themed web platforms.
+
+---
+
+<!-- ==================== KEY PROJECTS ==================== -->
+
+## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%237dd3fc" width="20" height="20" alt=""> Key Projects
+
+### AI & Full-Stack Web Applications
+
+**React · TypeScript · JavaScript · Python · Django · REST APIs** | `2024 – Present`
+
+- Developed production-oriented web apps including SONGly-AI, SportSphere, AI Dictionary, CineBook, Email Validator, AI JSON Corrector, Team Meeting Scheduler, CarTrace, News360, and ATS Resume Analyzer.
+- Built responsive interfaces using React, TypeScript, JavaScript, HTML5, and CSS3 with REST APIs, and implemented AI-powered functionality for resume analysis, JSON correction, and dictionary assistance.
+
+### DUNE Hotels — WordPress Hotel Booking & Management Platform
+
+**WordPress · PHP · MySQL · Custom Theme & Plugin** | `2025`
+
+- Developed a Six Senses-style WordPress hotel booking website with custom theme, plugin, and multi-step booking wizard.
+- Built an Admin Panel & Staff Dashboard with role-based access, bookings, payments, reports, and invoices.
+
+### SORA Chatbot — Local AI Chatbot
+
+**Python · Local LLM** | `2026 – Work in Progress`
+
+- Currently working on SORA Chatbot, an AI chatbot that runs locally on your own machine.
 
 ---
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
-## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%237dd3fc" width="20" height="20" alt=""> Featured Projects
+## <img src="https://api.iconify.design/lucide/folder-open.svg?color=%237dd3fc" width="20" height="20" alt=""> Featured Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>WORD</h3>
       <p><strong>React · TypeScript · Tailwind CSS</strong></p>
-      <p>A Microsoft Word-inspired document editor for creating, editing, and formatting documents through a modern web interface.</p>
-      <p><strong>Status:</strong> Work in Progress</p>
+      <p>A Microsoft Word-like document editor for creating, editing, and formatting documents, using React and TypeScript with Tailwind CSS for a responsive interface.</p>
       <a href="https://github.com/Meetduggar23/WORD">
         <img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository">
       </a>
@@ -163,8 +221,8 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   <tr>
     <td width="50%" valign="top">
       <h3>CarCure</h3>
-      <p><strong>Java · JSP · Servlets · MySQL · Apache Tomcat</strong></p>
-      <p>An automobile service booking system for managing customers, vehicles, and service appointments.</p>
+      <p><strong>Java · JSP · Servlets · MySQL · Apache Tomcat · HTML5 · CSS3</strong></p>
+      <p>An automobile service booking system for vehicle servicing, customer information, and appointments, using Java Servlets and JSP with MySQL and Apache Tomcat.</p>
       <a href="https://github.com/Meetduggar23/CarCure">
         <img src="https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository">
       </a>
@@ -185,6 +243,11 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 <!-- ==================== AI / ML ==================== -->
 
 ## <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%237dd3fc" width="20" height="20" alt=""> AI & Machine Learning
+
+**Python · TensorFlow · Streamlit · LangChain · LangGraph · OpenCV** | `2023`
+
+- Developed an AI Virtual Whiteboard using computer vision for gesture-based drawing and colour selection, and an AI Image Classifier using TensorFlow and Streamlit.
+- Built an AI Chat Assistant using LangChain and LangGraph for conversational AI workflows.
 
 <table width="100%">
   <tr>
@@ -218,6 +281,12 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 ## <img src="https://api.iconify.design/lucide/smartphone.svg?color=%237dd3fc" width="20" height="20" alt=""> Android Applications
 
+**Android Studio · Java · Kotlin** | `2025`
+
+- Developed an AirWave App for offline messaging between nearby Android devices using Bluetooth Low Energy (BLE).
+- Developed a Splitly App for managing and splitting expenses among groups through an Android-based user interface.
+- Developed a ScanMaster App for document scanning, automatic edge detection, image enhancement, text extraction, and multi-page PDFs.
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -241,9 +310,14 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 ---
 
-<!-- ==================== WEB ==================== -->
+<!-- ==================== WEB & PYTHON ==================== -->
 
-## <img src="https://api.iconify.design/lucide/globe.svg?color=%237dd3fc" width="20" height="20" alt=""> Web Applications
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%237dd3fc" width="20" height="20" alt=""> Web & Python Applications
+
+**HTML5 · CSS3 · JavaScript · Python** | `2023 – 2026`
+
+- Developed responsive websites including GritWorks Pvt. Ltd., House of Royce, and Nothing Before Coffee using HTML5, CSS3, and JavaScript.
+- Built Python utilities and web apps including Weather App, To-Do List, Chatbot, Password Generator, Currency Converter, and Color Picker, with API integration and automation.
 
 <table width="100%">
   <tr>
@@ -390,7 +464,7 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   <tr>
     <td align="center">
       <strong>Applications</strong><br><br>
-      CarCure · MiniBlog · Trivia Quiz · Splitly · ScanMaster
+      CarCure · MiniBlog · Trivia Quiz · Splitly · ScanMaster · AirWave
     </td>
   </tr>
 </table>
@@ -409,6 +483,12 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   <img src="https://skillicons.dev/icons?i=python,java,js,ts,kotlin,php,html,css&theme=dark" alt="Programming languages">
 </p>
 
+### Frameworks & Libraries
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,django,tensorflow&theme=dark" alt="Frameworks and libraries">
+</p>
+
 ### Frontend Development
 
 <p align="left">
@@ -421,29 +501,54 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   <img src="https://skillicons.dev/icons?i=nodejs,express,django&theme=dark" alt="Backend technologies">
 </p>
 
-### AI & Machine Learning
+### AI & LLM Technologies
 
 <p align="left">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
   <img src="https://img.shields.io/badge/LangChain-1a3d1a?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
   <img src="https://img.shields.io/badge/LangGraph-1a3d1a?style=flat-square&logoColor=white" alt="LangGraph">
   <img src="https://img.shields.io/badge/DeepEval-1a3d1a?style=flat-square&logoColor=white" alt="DeepEval">
-  <img src="https://img.shields.io/badge/LLM_Applications-1a3d1a?style=flat-square" alt="LLM Applications">
+  <img src="https://img.shields.io/badge/LLM_Application_Development-1a3d1a?style=flat-square" alt="LLM Application Development">
   <img src="https://img.shields.io/badge/Prompt_Engineering-1a3d1a?style=flat-square" alt="Prompt Engineering">
   <img src="https://img.shields.io/badge/Generative_AI-1a3d1a?style=flat-square" alt="Generative AI">
   <img src="https://img.shields.io/badge/Computer_Vision-1a3d1a?style=flat-square" alt="Computer Vision">
+  <img src="https://img.shields.io/badge/OpenCV-1a3d1a?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
 </p>
 
-### Databases
+### Databases & Data Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" alt="Database technologies">
 </p>
 
-### Development Tools
+### Development Tools & Platforms
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,eclipse,aws&theme=dark" alt="Development tools">
+</p>
+
+<p>
+  <strong>Also:</strong> SQL · JSP · Servlets · REST APIs · Responsive Web Design · Apache Tomcat · XAMPP · DBeaver · Chart.js · Microsoft Office · Streamlit
+</p>
+
+---
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+
+## GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Meetduggar23&theme=tokyonight" alt="GitHub profile details" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Meetduggar23&theme=tokyonight" alt="GitHub stats" width="48%">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Meetduggar23&theme=tokyonight&hide_border=true&background=0d1117&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub streak" width="48%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Meetduggar23&theme=tokyonight" alt="Repos per language" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Meetduggar23&theme=tokyonight" alt="Most commit language" width="48%">
 </p>
 
 ---
@@ -458,32 +563,32 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   <tr>
     <td width="50%" valign="top">
       <h3>Trade-o-mania</h3>
-      <p><strong>1st Place</strong></p>
-      <p>Secured first position among 600+ SICSR participants in a stock market simulation.</p>
+      <p><strong>Winner · 1st Place</strong></p>
+      <p>1st Place with a 6-member team among 600+ SICSR participants in a stock market simulation.</p>
     </td>
     <td width="50%" valign="top">
       <h3>UI/UX Design Award</h3>
       <p><strong>1st Place</strong></p>
-      <p>Secured first position among 80+ participants for Splitwise App UI/UX design.</p>
+      <p>1st Prize among 80+ participants for the Splitwise App UI/UX design.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Career Fair</h3>
       <p><strong>Runner-up · 2nd Place</strong></p>
-      <p>Achieved second position among 400+ students in Logical Reasoning, Mathematics, and English.</p>
+      <p>2nd Place among 400+ students in Logical Reasoning, Mathematics, and English.</p>
     </td>
     <td width="50%" valign="top">
       <h3>IIC Internal Hackathon</h3>
-      <p>Participated in the Institution's Innovation Council Internal Hackathon at SICSR.</p>
+      <p>Participated in the Institution's Innovation Council Internal Hackathon organised by SICSR.</p>
     </td>
   </tr>
 </table>
 
 ### Additional Achievements
 
-- **USMAS:** Basic and Elementary Mental Arithmetic certification.
-- **Technical Training:** Practical training in Data Structures and Algorithms, Python, Java, HTML, CSS, and SQL.
+- **USMAS:** Completed Basic and Elementary Mental Arithmetic certification, demonstrating numerical speed and accuracy.
+- **Data Structures & Algorithms:** Completed coursework and practical training in DSA, Python, Java, HTML, CSS, and SQL at SICSR.
 
 ---
 
@@ -491,18 +596,20 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 ## <img src="https://api.iconify.design/lucide/book-open-check.svg?color=%237dd3fc" width="20" height="20" alt=""> Courses & Certifications
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Claude_API-1a3d1a?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
-  <img src="https://img.shields.io/badge/Agent_Skills-1a3d1a?style=flat-square" alt="Agent Skills">
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-1a3d1a?style=flat-square" alt="Model Context Protocol">
-  <img src="https://img.shields.io/badge/Claude_Code_in_Action-1a3d1a?style=flat-square" alt="Claude Code in Action">
-  <img src="https://img.shields.io/badge/Data_Analytics-1a3d1a?style=flat-square" alt="Data Analytics">
-  <img src="https://img.shields.io/badge/Generative_AI-1a3d1a?style=flat-square" alt="Generative AI">
-  <img src="https://img.shields.io/badge/Digital_Marketing-1a3d1a?style=flat-square" alt="Digital Marketing">
-  <img src="https://img.shields.io/badge/Microsoft_Excel-1a3d1a?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
-  <img src="https://img.shields.io/badge/Content_and_Script_Creation-1a3d1a?style=flat-square" alt="Content and Script Creation">
-  <img src="https://img.shields.io/badge/Service_Learning-1a3d1a?style=flat-square" alt="Service Learning">
-</p>
+| Course | Provider |
+| --- | --- |
+| Claude API | Anthropic |
+| Claude Code in Action | Anthropic |
+| Agent Skills | Anthropic |
+| Model Context Protocol | Anthropic |
+| Data Analytics | Google |
+| Generative AI: Intro & Applications | IBM |
+| Microsoft Excel | Intellipaat |
+| Digital Marketing | Simplilearn |
+| Content & Script Creation | Collegedunia |
+| Service Learning | ExploreiT |
+| RS-CIT | VMOU, Kota |
+| USMAS (Basic & Elementary) | USMAS |
 
 ---
 
@@ -510,12 +617,12 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
 
 <a id="contact"></a>
 
-## <img src="https://api.iconify.design/lucide/send.svg?color=%237dd3fc" width="20" height="20" alt=""> Contact
+## <img src="https://api.iconify.design/lucide/send.svg?color=%237dd3fc" width="20" height="20" alt=""> Let's Connect
 
 <p align="center">
   <strong>Have an idea, opportunity, or project to discuss?</strong>
   <br>
-  Feel free to connect with me.
+  Feel free to connect with me — I'm always open to learning, collaborating, and building.
 </p>
 
 <p align="center">
