@@ -531,28 +531,6 @@ Currently pursuing a **Bachelor of Computer Applications (BCA Honours)** at **Sy
   <strong>Also:</strong> SQL · JSP · Servlets · REST APIs · Responsive Web Design · Apache Tomcat · XAMPP · DBeaver · Chart.js · Microsoft Office · Streamlit
 </p>
 
----
-
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Meetduggar23&theme=tokyonight" alt="GitHub profile details" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Meetduggar23&theme=tokyonight" alt="GitHub stats" width="48%">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Meetduggar23&theme=tokyonight&hide_border=true&background=0d1117&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub streak" width="48%">
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Meetduggar23&theme=tokyonight" alt="Repos per language" width="48%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Meetduggar23&theme=tokyonight" alt="Most commit language" width="48%">
-</p>
-
----
-
 <!-- ==================== ACHIEVEMENTS ==================== -->
 
 <a id="achievements"></a>
